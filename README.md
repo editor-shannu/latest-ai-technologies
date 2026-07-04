@@ -13,3 +13,9 @@ AI agents capable of planning and executing multi-step tasks are gaining popular
 - **CrewAI**: Role-based agent orchestrations for collaborative tasks.
 - **AutoGen**: Conversational agent frameworks developed by Microsoft.
 - **LangGraph**: Stateful, multi-actor applications built on top of LangChain.
+
+## 3. Generative Image & Video (Added July 4)
+Visual synthesis models are pushing the boundaries of photorealism:
+- **Stable Diffusion 3**: Advanced text-to-image generation using diffusion transformers.
+- **Midjourney v6**: Premium quality artistic and photorealistic image generation.
+- **Sora**: OpenAI's text-to-video generation model capable of creating complex scenes.
