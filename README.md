@@ -25,3 +25,9 @@ High-fidelity audio models are creating realistic speech and music from text:
 - **Suno AI**: State-of-the-art text-to-song generator.
 - **Udio**: High-fidelity music production model.
 - **ElevenLabs**: Human-like speech synthesis and voice cloning technology.
+
+## 5. AI Coding Assistants (Added July 6)
+Coding tools are moving beyond autocomplete to full software development agents:
+- **GitHub Copilot Workspace**: An environment for planning and building software projects.
+- **Cursor**: An AI-first code editor with powerful codebase understanding features.
+- **Supermaven**: An editor extension featuring a fast and large context window.
